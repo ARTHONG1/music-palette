@@ -1,33 +1,335 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>소리팔레트 · 초등 음악 창작과 감상</title>
-<meta name="description" content="송 메이커로 나만의 가락을 만들고 Paint With Music으로 음악을 그려 보세요. 초등 4학년 음악 활동 도구, 2차시 수업 가이드와 인쇄용 학습지.">
-<link rel="icon" href="assets/hero.svg"><link rel="stylesheet" href="style.css"></head>
-<body id="top"><a class="skip" href="#main">본문 바로가기</a>
-<header><div class="wrap bar"><a href="#top" class="logo"><span><i data-i="music"></i></span>소리팔레트</a>
-<nav><a href="#tools">수업 도구</a><a href="#guide">수업 가이드</a><a href="#sheets">학습지</a></nav>
-<button class="share" data-qr="site"><i data-i="qr-code"></i> 수업 공유</button></div></header>
-<main id="main">
-<section class="hero wrap"><div class="intro"><div class="tag"><i data-i="sparkles"></i>초등 4학년 음악 <em></em> 창작과 감상</div>
-<h1>가락을 만들고,<br><span>음악을 그려요</span></h1>
-<p>나만의 가락을 연주하고, 음악에서 느낀<br class="mobile"> 분위기를<br class="wide"> 선과 색으로 표현해 보세요.</p>
-<div class="actions"><button class="primary" id="start"><i data-i="circle-play"></i>수업 시작하기</button><a class="btn" href="worksheets/music.pdf" download="소리팔레트-전체학습지.pdf"><i data-i="download"></i>학습지 PDF</a></div></div>
-<img src="assets/hero.svg" alt="헤드폰을 쓰고 무지개 가락을 그리는 토끼" width="610" height="395"></section>
-<section id="tools" class="wrap section"><div class="row"><h2><i data-i="shapes"></i>수업 도구</h2><button class="more" aria-expanded="false" aria-controls="extra">도구 더 보기 <i data-i="plus"></i></button></div>
-<div class="cards" id="mainTools"></div><div class="cards" hidden id="extra"></div>
-</section>
-<section id="guide" class="section band"><div class="wrap">
-<div class="row"><h2><i data-i="book-open"></i>수업 가이드</h2><small>교사용 · 2차시 예시</small></div>
-<div class="tabs"><button aria-pressed="true" data-tab="0">1차시　가락 만들기</button><button aria-pressed="false" data-tab="1">2차시　음악 그리기</button></div>
-<div id="plan"></div>
-<details><summary>학생 로그인 없이 작품 받기 <i data-i="chevron-down"></i></summary>
-<p>선생님이 <a href="https://padlet.com/" target="_blank" rel="noopener">패들렛</a>에서 일반 보드를 만들고 <b>공유 → 제출 양식</b>을 켭니다. 제출 양식에서 로그인 요구를 끄고, 제출 후에는 확인 페이지만 표시하세요. 보드 방문자 권한은 ‘접근 불가’로 설정합니다.</p>
-<p>학생에게는 <b>제출 양식 링크</b>를 따로 안내하세요. 제목은 ‘1반 07번 · 1차시’처럼 쓰고 본문에 작품 링크와 설명을 넣습니다. 학생 작품이나 이름을 이 공개 사이트에 올리지 마세요. <a href="https://padlet.help/l/en/article/hwgf8e2f1y-enlaces-de-solicitud-de-presentaci-n" target="_blank" rel="noopener">패들렛 공식 안내 ↗</a></p></details>
-<details><summary>수업 전 준비와 평가 기준 <i data-i="chevron-down"></i></summary><p>학생별 기기, 이어폰, 배운 악기와 인쇄한 학습지를 준비합니다. 학교 기기의 비로그인 브라우저로 각 도구와 제출 양식을 미리 열어 보세요. 두 도구는 자동으로 연동되지 않습니다. 원곡을 먼저 충분히 듣고 그림을 그립니다.</p>
-<p><b>창작</b>　조건에 맞는 자연스러운 가락을 만들었는지, 자신이 만든 가락을 악기로 정확히 연주하며 발표하는지 관찰합니다. 앱의 자동 재생과 학생의 연주를 구분합니다.</p><p><b>감상</b>　빠르기, 셈여림, 음색 등 들은 특징을 곡의 분위기에 어울리는 그림으로 얼마나 구체적으로 나타냈는지 살핍니다. 그림 솜씨나 앱에서 만들어진 음악의 완성도는 평가하지 않습니다.</p></details>
-</div></section>
-<section id="sheets" class="section wrap"><div class="row"><h2><i data-i="files"></i>학습지</h2><small>A4 인쇄용 · PDF</small></div>
-<div class="papers"></div></section></main>
-<footer><div class="wrap row"><b>소리팔레트</b><a href="#top">맨 위로 <i data-i="arrow-up"></i></a></div></footer>
-<dialog aria-labelledby="dialogTitle"><button id="close" aria-label="닫기"><i data-i="x"></i></button><div id="popup"></div></dialog>
-<script src="icons.js"></script><script src="app.js"></script><script src="lesson.js"></script></body></html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>소리팔레트 | 초등 음악 수업 도구와 활동지</title>
+    <meta
+      name="description"
+      content="초등 음악 선생님을 위한 창작·감상 도구 모음. 송 메이커와 Paint With Music의 공식 영상, 수업 활용 아이디어와 인쇄용 활동지를 한곳에서 살펴보세요."
+    />
+    <link rel="icon" href="assets/hero.svg" />
+    <link rel="stylesheet" href="style.css?v=2" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#tools">본문 바로가기</a>
+    <header>
+      <div class="wrap bar">
+        <a class="logo" href="#top"
+          ><span><i data-i="music"></i></span>소리팔레트</a
+        >
+        <nav aria-label="자료 찾기">
+          <a href="#tools">활동 도구</a><a href="#more">참고 도구</a
+          ><a href="#sheets">활동지</a>
+        </nav>
+        <a
+          class="primary"
+          href="worksheets/music.pdf"
+          download="소리팔레트-활동지-모음.pdf"
+          ><i data-i="download"></i>활동지 모음 PDF</a
+        >
+      </div>
+    </header>
+    <main class="wrap">
+      <section id="tools" aria-labelledby="headline">
+        <div class="heading">
+          <div>
+            <div class="label">교사용 자료실 <span>/</span> 초등 4학년</div>
+            <h1 id="headline">음악 수업 <span>활동 도구</span></h1>
+            <p>
+              학생 로그인 없이 쓸 수 있는 두 가지 도구를 공식 영상과 수업 예시로
+              소개합니다.
+            </p>
+          </div>
+          <img src="assets/hero.svg" width="610" height="395" alt="" />
+        </div>
+        <div class="featured">
+          <article id="song">
+            <div class="cover">
+              <span class="tag">창작</span>
+              <div class="art"></div>
+              <button
+                class="play"
+                data-video="song"
+                aria-label="송 메이커 공식 영상 재생"
+              >
+                <i data-i="circle-play"></i>1:38
+              </button>
+            </div>
+            <div class="body">
+              <small>Chrome Music Lab</small>
+              <h2>송 메이커 <span lang="en">Song Maker</span></h2>
+              <p>
+                격자에 음을 찍으면 왼쪽부터 가락이 재생됩니다. 음의 높낮이와
+                반복을 눈으로 확인하며 작곡할 수 있습니다.
+              </p>
+              <div class="use">
+                <b>수업 활용</b>
+                <p>
+                  두 마디 중 뒤 네 박만 바꿔 끝맺음을 비교합니다. 더 자연스러운
+                  가락을 골라 실로폰으로 연주하게 해 보세요.
+                </p>
+              </div>
+              <div class="meta">
+                <strong>작품 공유</strong> Save → Copy Link 또는 WAV 파일
+              </div>
+              <button class="watch" data-video="song">
+                <i data-i="circle-play"></i
+                ><span
+                  >공식 소개 영상<small>Experiments with Google</small></span
+                ><time datetime="PT98S">1:38</time>
+              </button>
+              <div class="row">
+                <a
+                  class="go"
+                  href="https://musiclab.chromeexperiments.com/Song-Maker/"
+                  target="_blank"
+                  rel="noopener"
+                  >도구 열기 <i data-i="arrow-up-right"></i></a
+                ><a
+                  class="save"
+                  href="worksheets/song.pdf"
+                  download="송메이커-두마디가락.pdf"
+                  ><i data-i="download"></i>활동지 PDF</a
+                >
+              </div>
+            </div>
+          </article>
+          <article id="paint">
+            <div class="cover">
+              <span class="tag">감상 · 표현</span>
+              <div class="art"></div>
+              <button
+                class="play"
+                data-video="paint"
+                aria-label="Paint With Music 공식 작품 예시 재생"
+              >
+                <i data-i="circle-play"></i>0:18
+              </button>
+            </div>
+            <div class="body">
+              <small>Google Arts &amp; Culture</small>
+              <h2>Paint With Music</h2>
+              <p>
+                그림을 그리면 붓의 움직임이 악기 소리로 바뀝니다. 같은 선도
+                플루트와 바이올린으로 그리면 음색이 달라집니다.
+              </p>
+              <div class="use">
+                <b>수업 활용</b>
+                <p>
+                  감상곡을 두 번 들려준 뒤, 인상 깊은 부분을 선으로 표현하게
+                  합니다. 선의 높이와 모양을 고른 이유를 원곡의 특징과 연결해
+                  묻습니다.
+                </p>
+              </div>
+              <div class="meta">
+                <strong>작품 공유</strong> 그림 왼쪽 위 공유 → 탭하여 링크 복사
+              </div>
+              <button class="watch" data-video="paint">
+                <i data-i="circle-play"></i
+                ><span
+                  >공식 작품 예시 영상<small
+                    >Google Arts &amp; Culture Lab · Magenta</small
+                  ></span
+                ><time datetime="PT18S">0:18</time>
+              </button>
+              <div class="row">
+                <a
+                  class="go"
+                  href="https://artsandculture.google.com/experiment/paint-with-music/YAGuJyDB-XbbWg?hl=ko"
+                  target="_blank"
+                  rel="noopener"
+                  >도구 열기 <i data-i="arrow-up-right"></i></a
+                ><a
+                  class="save"
+                  href="worksheets/paint.pdf"
+                  download="페인트위드뮤직-그림으로감상.pdf"
+                  ><i data-i="download"></i>활동지 PDF</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+        <aside>
+          <i data-i="sparkles"></i>
+          <div>
+            <h3>두 도구를 함께 쓴다면</h3>
+            <p>
+              송 메이커 화면을 가리고 곡을 들려준 뒤, Paint With Music에서 들은
+              느낌을 그리게 합니다. 두 도구 사이에 곡이 자동으로 옮겨지지는
+              않습니다. 음악의 어떤 특징을 그림으로 나타냈는지 한 문장으로
+              받으면 감상 과정을 살필 수 있습니다.
+            </p>
+          </div>
+        </aside>
+      </section>
+      <section id="more">
+        <h2>함께 살펴볼 도구</h2>
+        <div class="extras">
+          <article>
+            <div class="art"></div>
+            <div>
+              <small>소리 탐색</small>
+              <h3>
+                <a
+                  href="https://musiclab.chromeexperiments.com/Kandinsky/"
+                  target="_blank"
+                  rel="noopener"
+                  >칸딘스키 <i data-i="arrow-up-right"></i
+                ></a>
+              </h3>
+              <p>
+                도형과 선에 따라 소리가 달라집니다. 수업 도입에서 소리를 예상해
+                보기에 좋습니다. 소리까지 남기려면 화면 녹화가 필요합니다.
+              </p>
+            </div>
+          </article>
+          <article>
+            <div class="art"></div>
+            <div>
+              <small>가락과 패턴</small>
+              <h3>
+                <a
+                  href="https://draw.audio/simple"
+                  target="_blank"
+                  rel="noopener"
+                  >Draw.Audio <i data-i="arrow-up-right"></i
+                ></a>
+              </h3>
+              <p>
+                격자에 반복 무늬를 그려 리듬과 가락의 변화를 비교합니다. 간단
+                모드에서 Share로 작품 링크를 만들 수 있습니다.
+              </p>
+            </div>
+          </article>
+          <article>
+            <div class="art"></div>
+            <div>
+              <small>AI 음악 감상</small>
+              <h3>
+                <a
+                  href="https://artsandculture.google.com/experiment/musical-canvas/6AF2kMdrQhI4tQ?hl=ko"
+                  target="_blank"
+                  rel="noopener"
+                  >Musical Canvas <i data-i="arrow-up-right"></i
+                ></a>
+              </h3>
+              <p>
+                AI가 그림을 해석해 배경 음악을 만듭니다. 교사가 시연한 후,
+                학생들이 예상한 분위기와 생성된 음악을 비교해 보세요.
+              </p>
+            </div>
+          </article>
+          <article>
+            <div class="art"></div>
+            <div>
+              <small>작품 수합</small>
+              <h3>
+                <a href="https://padlet.com/" target="_blank" rel="noopener"
+                  >패들렛 <i data-i="arrow-up-right"></i
+                ></a>
+              </h3>
+              <p>
+                교사 계정에서 제출 양식을 만들고 로그인 요구를 끄면 학생별
+                링크를 받을 수 있습니다. 반별 양식은 학급 안에서만 공유하세요.
+              </p>
+              <div class="links">
+                <button data-video="padlet">
+                  <i data-i="circle-play"></i>공식 소개 2:12</button
+                ><a
+                  href="https://padlet.help/l/en/article/hwgf8e2f1y-enlaces-de-solicitud-de-presentaci-n"
+                  target="_blank"
+                  rel="noopener"
+                  >양식 설정법 ↗</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="sheets">
+        <h2>활동지 다운로드</h2>
+        <p>
+          학생 배부용 A4 자료입니다. 도구로 바로 연결되는 QR 코드가 들어
+          있습니다.
+        </p>
+        <div class="papers">
+          <div>
+            <div>
+              <small>창작 · 1쪽</small>
+              <h3>두 마디 가락을 만들어요</h3>
+              <p>8박 격자 악보와 연주 점검표</p>
+            </div>
+            <div class="row">
+              <a href="worksheets/song.pdf" target="_blank" rel="noopener"
+                >미리보기</a
+              ><a
+                class="save"
+                href="worksheets/song.pdf"
+                download="송메이커-두마디가락.pdf"
+                ><i data-i="download"></i>PDF 받기</a
+              >
+            </div>
+          </div>
+          <div>
+            <div>
+              <small>감상 · 1쪽</small>
+              <h3>내 그림이 음악이 돼요</h3>
+              <p>감상 기록과 그림 표현 활동</p>
+            </div>
+            <div class="row">
+              <a href="worksheets/paint.pdf" target="_blank" rel="noopener"
+                >미리보기</a
+              ><a
+                class="save"
+                href="worksheets/paint.pdf"
+                download="페인트위드뮤직-그림으로감상.pdf"
+                ><i data-i="download"></i>PDF 받기</a
+              >
+            </div>
+          </div>
+          <div>
+            <div>
+              <small>전체 · 2쪽</small>
+              <h3>창작과 감상 활동지 모음</h3>
+              <p>두 활동지를 한 파일로 인쇄</p>
+            </div>
+            <div class="row">
+              <a href="worksheets/music.pdf" target="_blank" rel="noopener"
+                >미리보기</a
+              ><a
+                class="save"
+                href="worksheets/music.pdf"
+                download="소리팔레트-활동지-모음.pdf"
+                ><i data-i="download"></i>PDF 받기</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap row">
+        <span>소리팔레트 · 초등 음악 교사 자료실</span
+        ><a href="#top">맨 위로 ↑</a>
+      </div>
+    </footer>
+    <dialog aria-labelledby="videoTitle">
+      <div class="row">
+        <h2 id="videoTitle"></h2>
+        <button id="close" aria-label="영상 닫기"><i data-i="x"></i></button>
+      </div>
+      <div id="player"></div>
+      <p id="caption"></p>
+      <div class="row">
+        <a id="source" target="_blank" rel="noopener">공식 출처 ↗</a
+        ><a id="external" target="_blank" rel="noopener"
+          >영상 새 창에서 열기 ↗</a
+        >
+      </div>
+    </dialog>
+    <script src="icons.js"></script>
+    <script src="app.js?v=2"></script>
+  </body>
+</html>
 
