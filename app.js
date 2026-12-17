@@ -118,3 +118,15 @@ dialog.addEventListener("click", (e) => {
     dialog.close();
 });
 dialog.addEventListener("close", () => player.replaceChildren());
+
+const filters = document.querySelector(".filters");
+filters.hidden = false;
+filters.addEventListener("click", (event) => {
+  const selected = event.target.closest("button[data-group]");
+  if (!selected) return;
+  const group = selected.dataset.group;
+  for (const btn of filters.querySelectorAll("button"))
+    btn.setAttribute("aria-pressed", String(btn === selected));
+  for (const row of document.querySelectorAll("#songList li"))
+    row.hidden = group !== "0" && row.dataset.category !== group;
+});

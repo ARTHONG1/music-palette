@@ -9,7 +9,7 @@
       content="초등 음악 선생님을 위한 창작·감상 도구 모음. 송 메이커와 Paint With Music의 공식 영상, 수업 활용 아이디어와 인쇄용 활동지를 한곳에서 살펴보세요."
     />
     <link rel="icon" href="assets/hero.svg" />
-    <link rel="stylesheet" href="style.css?v=2" />
+    <link rel="stylesheet" href="style.css?v=3" />
   </head>
   <body id="top">
     <a class="skip" href="#tools">본문 바로가기</a>
@@ -19,8 +19,8 @@
           ><span><i data-i="music"></i></span>소리팔레트</a
         >
         <nav aria-label="자료 찾기">
-          <a href="#tools">활동 도구</a><a href="#more">참고 도구</a
-          ><a href="#sheets">활동지</a>
+          <a href="#tools">활동 도구</a><a href="#songs">예시곡</a
+          ><a href="#more">참고 도구</a><a href="#sheets">활동지</a>
         </nav>
         <a
           class="primary"
@@ -57,7 +57,10 @@
               </button>
             </div>
             <div class="body">
-              <small>Chrome Music Lab</small>
+              <div class="song-head">
+                <small>Chrome Music Lab</small
+                ><a href="#songs">예시곡 23곡 보기 ↓</a>
+              </div>
               <h2>송 메이커 <span lang="en">Song Maker</span></h2>
               <p>
                 격자에 음을 찍으면 왼쪽부터 가락이 재생됩니다. 음의 높낮이와
@@ -162,6 +165,251 @@
             </p>
           </div>
         </aside>
+      </section>
+      <section id="songs" aria-labelledby="songsTitle">
+        <h2 id="songsTitle">송 메이커 예시곡 <span>23곡</span></h2>
+        <p>
+          곡 제목을 누르면 음표가 입력된 편집 화면이 새 탭에서 열립니다. ▶로
+          들어 보고 악기나 빠르기를 바꿔 보세요.
+        </p>
+        <div class="filters" role="group" aria-label="예시곡 분류" hidden>
+          <button data-group="0" aria-pressed="true">전체</button
+          ><button data-group="1" aria-pressed="false">동요·클래식</button
+          ><button data-group="2" aria-pressed="false">캐럴</button
+          ><button data-group="3" aria-pressed="false">K-POP·국내곡</button
+          ><button data-group="4" aria-pressed="false">게임·영화·팝</button>
+        </div>
+        <ul id="songList">
+          <li data-category="1">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/5954415430205440"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>반짝반짝 작은 별<small>동요·클래식</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="1">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/4580869698224128"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>생일 축하 노래<small>동요·클래식</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="1">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/6345698748661760"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>메리의 작은 양<small>동요·클래식</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="1">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/6453889902575616"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>런던 다리<small>동요·클래식</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="1">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/5658731603820544"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>환희의 송가<small>베토벤</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="1">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/5167751322664960"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>You Are My Sunshine<small>동요·클래식</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="1">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/4930428462956544"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>성자의 행진<small>동요·클래식</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="1">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/6532975206596608"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>젓가락 행진곡<small>동요·클래식</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="1">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/5861620345733120"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>터키 행진곡<small>모차르트</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="2">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/4545187803693056"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i><span>징글벨<small>캐럴</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="2">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/4982811337031680"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>기쁘다 구주 오셨네<small>캐럴</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="2">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/6038342499696640"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>God Rest Ye Merry Gentlemen<small>캐럴</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="3">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/5633751661150208"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i><span>사랑을 했다<small>iKON</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="3">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/5011922001068032"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i><span>Dynamite<small>BTS</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="3">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/6027779338665984"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i><span>나의 X에게<small>경서</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="3">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/6137568337068032"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>너에게 난, 나에게 넌<small>자전거 탄 풍경</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="3">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/4627523356459008"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>아리랑<small>대취타 편곡</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="4">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/6342027532435456"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>슈퍼 마리오 브라더스<small>게임·영화·팝</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="4">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/5194008432214016"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>Sweden<small>마인크래프트</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="4">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/5950558432133120"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>Megalovania<small>언더테일</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="4">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/5436978943229952"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>캐리비안의 해적 OST<small>게임·영화·팝</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="4">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/4680724440416256"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i
+              ><span>어벤져스 OST<small>게임·영화·팝</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+          <li data-category="4">
+            <a
+              href="https://musiclab.chromeexperiments.com/Song-Maker/song/6452261975752704"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i data-i="music"></i><span>Faded<small>Alan Walker</small></span
+              ><i data-i="arrow-up-right"></i
+            ></a>
+          </li>
+        </ul>
+        <p class="note">
+          일부 예시는 원곡의 한 부분을 편곡한 작품입니다. 수정한 뒤 Save → Copy
+          Link로 새 작품 주소를 복사할 수 있습니다.
+        </p>
       </section>
       <section id="more">
         <h2>함께 살펴볼 도구</h2>
@@ -329,7 +577,6 @@
       </div>
     </dialog>
     <script src="icons.js"></script>
-    <script src="app.js?v=2"></script>
+    <script src="app.js?v=3"></script>
   </body>
 </html>
-
