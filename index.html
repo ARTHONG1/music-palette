@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>소리팔레트 · 초등 음악 창작과 감상</title>
+<meta name="description" content="송 메이커로 나만의 가락을 만들고 Paint With Music으로 음악을 그려 보세요. 초등 4학년 음악 활동 도구, 2차시 수업 가이드와 인쇄용 학습지.">
+<link rel="icon" href="assets/hero.svg"><link rel="stylesheet" href="style.css"></head>
+<body id="top"><a class="skip" href="#main">본문 바로가기</a>
+<header><div class="wrap bar"><a href="#top" class="logo"><span><i data-i="music"></i></span>소리팔레트</a>
+<nav><a href="#tools">수업 도구</a><a href="#guide">수업 가이드</a><a href="#sheets">학습지</a></nav>
+<button class="share" data-qr="site"><i data-i="qr-code"></i> 수업 공유</button></div></header>
+<main id="main">
+<section class="hero wrap"><div class="intro"><div class="tag"><i data-i="sparkles"></i>초등 4학년 음악 <em></em> 창작과 감상</div>
+<h1>가락을 만들고,<br><span>음악을 그려요</span></h1>
+<p>나만의 가락을 연주하고, 음악에서 느낀<br class="mobile"> 분위기를<br class="wide"> 선과 색으로 표현해 보세요.</p>
+<div class="actions"><button class="primary" id="start"><i data-i="circle-play"></i>수업 시작하기</button><a class="btn" href="worksheets/music.pdf" download="소리팔레트-전체학습지.pdf"><i data-i="download"></i>학습지 PDF</a></div></div>
+<img src="assets/hero.svg" alt="헤드폰을 쓰고 무지개 가락을 그리는 토끼" width="610" height="395"></section>
+<section id="tools" class="wrap section"><div class="row"><h2><i data-i="shapes"></i>수업 도구</h2><button class="more" aria-expanded="false" aria-controls="extra">도구 더 보기 <i data-i="plus"></i></button></div>
+<div class="cards" id="mainTools"></div><div class="cards" hidden id="extra"></div>
+</section>
+<section id="guide" class="section band"><div class="wrap">
+<div class="row"><h2><i data-i="book-open"></i>수업 가이드</h2><small>교사용 · 2차시 예시</small></div>
+<div class="tabs"><button aria-pressed="true" data-tab="0">1차시　가락 만들기</button><button aria-pressed="false" data-tab="1">2차시　음악 그리기</button></div>
+<div id="plan"></div>
+<details><summary>학생 로그인 없이 작품 받기 <i data-i="chevron-down"></i></summary>
+<p>선생님이 <a href="https://padlet.com/" target="_blank" rel="noopener">패들렛</a>에서 일반 보드를 만들고 <b>공유 → 제출 양식</b>을 켭니다. 제출 양식에서 로그인 요구를 끄고, 제출 후에는 확인 페이지만 표시하세요. 보드 방문자 권한은 ‘접근 불가’로 설정합니다.</p>
+<p>학생에게는 <b>제출 양식 링크</b>를 따로 안내하세요. 제목은 ‘1반 07번 · 1차시’처럼 쓰고 본문에 작품 링크와 설명을 넣습니다. 학생 작품이나 이름을 이 공개 사이트에 올리지 마세요. <a href="https://padlet.help/l/en/article/hwgf8e2f1y-enlaces-de-solicitud-de-presentaci-n" target="_blank" rel="noopener">패들렛 공식 안내 ↗</a></p></details>
+<details><summary>수업 전 준비와 평가 기준 <i data-i="chevron-down"></i></summary><p>학생별 기기, 이어폰, 배운 악기와 인쇄한 학습지를 준비합니다. 학교 기기의 비로그인 브라우저로 각 도구와 제출 양식을 미리 열어 보세요. 두 도구는 자동으로 연동되지 않습니다. 원곡을 먼저 충분히 듣고 그림을 그립니다.</p>
+<p><b>창작</b>　조건에 맞는 자연스러운 가락을 만들었는지, 자신이 만든 가락을 악기로 정확히 연주하며 발표하는지 관찰합니다. 앱의 자동 재생과 학생의 연주를 구분합니다.</p><p><b>감상</b>　빠르기, 셈여림, 음색 등 들은 특징을 곡의 분위기에 어울리는 그림으로 얼마나 구체적으로 나타냈는지 살핍니다. 그림 솜씨나 앱에서 만들어진 음악의 완성도는 평가하지 않습니다.</p></details>
+</div></section>
+<section id="sheets" class="section wrap"><div class="row"><h2><i data-i="files"></i>학습지</h2><small>A4 인쇄용 · PDF</small></div>
+<div class="papers"></div></section></main>
+<footer><div class="wrap row"><b>소리팔레트</b><a href="#top">맨 위로 <i data-i="arrow-up"></i></a></div></footer>
+<dialog aria-labelledby="dialogTitle"><button id="close" aria-label="닫기"><i data-i="x"></i></button><div id="popup"></div></dialog>
+<script src="icons.js"></script><script src="app.js"></script><script src="lesson.js"></script></body></html>
+
